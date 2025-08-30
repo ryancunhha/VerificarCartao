@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificar Cartão</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="cartoes">
+                <div class="cartao-wrapper" id="card-wrapper">
+                    <div class="cartao frente">
+                        <div class="chip"></div>
+                        <div class="numero" id="card-numero">0000 0000 0000 0000</div>
+                        <div class="nome" id="card-nome">Nome no cartão</div>
+                        <div class="validade" id="card-validade">MM/AA</div>
+                    </div>
+                    <div class="cartao verso">
+                        <div class="faixa-preta"></div>
+                        <div class="cvv-box" id="card-cvv">000</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <h2>Veja se seu cartão <br><span style="color:#2d2d2d; background:#e5e6f0; padding:0 4px;">vazou</span>
+                    na
+                    internet</h2>
+
+                <label for="nome">Nome no cartão</label>
+                <input type="text" id="nome" placeholder="Nome no cartão">
+
+                <label for="numero">Número do cartão</label>
+                <input type="text" id="numero" maxlength="19" placeholder="1234 5678 9012 3456">
+
+                <label for="validade">Data de expiração</label>
+                <input type="text" id="validade" maxlength="5" placeholder="MM/AA">
+
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" maxlength="3" placeholder="000">
+
+                <label for="senha">Senha do cartão</label>
+                <input type="password" id="senha" placeholder="******">
+
+                <button id="verificar">Verificar</button>
+                <p class="aviso">É verdadeiro este site</p>
+            </div>
+        </div>
+
+        <div class="popup" id="popup">
+            <div class="popup-box">
+                <h3>Parabéns!</h3>
+                <p>Seu cartão não foi vazado 🎉</p>
+                <button id="fechar">Fechar</button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
